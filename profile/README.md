@@ -7,9 +7,8 @@
   </a>
 </h1>
 
+## ➜ [openccu-lite Website](https://openccu-lite.github.io)
+## ➜ [openccu-lite Github Readme](https://github.com/openccu-lite/openccu-lite#readme)
+## ➜ Downloads 
 [![stable release](https://img.shields.io/github/v/release/openccu-lite/openccu-lite?label=stable)](https://github.com/openccu-lite/openccu-lite/releases/latest)
 [![beta release](https://openccu-lite.github.io/openccu-lite/beta.svg)](https://github.com/openccu-lite/openccu-lite/releases)
-
-## ➜ [openccu-lite Website](https://openccu-lite.github.io)
-
-## ➜ [openccu-lite Github Readme](https://github.com/openccu-lite/openccu-lite#readme)
